@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMe - Descubra o Seu Próximo Destino</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="top">
+        <nav class="navbar">
+            <div class="logo">Trip<span>Me</span></div>
+            <ul class="nav-links">
+                <li><a href="#tripme">TripMe</a></li>
+                <li><a href="#meetus">Nos Encontre</a></li>
+                <li><a href="#advice">Conselhos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner" aria-label="Banner de boas-vindas">
+            <div class="banner-overlay">
+                <h1>Explore Vilarejos Encantadores</h1>
+                <p>Encontre a paz e a história nos cantos mais remotos da Europa.</p>
+                <a href="#tripme" class="btn-banner">Começar Jornada</a>
+            </div>
+        </section>
+
+        <section id="tripme" class="content-section">
+            <div class="container">
+                <h2>TripMe</h2>
+                <p class="subtitle">O seu guia personalizado para destinos inexplorados.</p>
+                <div class="grid-cards">
+                    <div class="card">
+                        <h3>Cultura Local</h3>
+                        <p>Viva como um morador local em vilarejos repletos de tradição e histórias centenárias.</p>
+                    </div>
+                    <div class="card" id="card-destaque">
+                        <h3>Destinos Secretos</h3>
+                        <p>Lugares que não estão nos guias turísticos tradicionais, selecionados a dedo para você.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Experiência Única</h3>
+                        <p>Desconecte-se do caos urbano e respire a calmaria das montanhas e vales europeus.</p>
+                    </div>
+                </div>
+                <a href="#top" class="back-to-top">▲ Voltar ao Topo</a>
+            </div>
+        </section>
+
+        <section id="meetus" class="content-section section-alternate">
+            <div class="container">
+                <h2>Nos Encontre</h2>
+                <p class="subtitle">Pronto para planejar? Saiba onde estamos ou deixe uma mensagem.</p>
+                
+                <div class="meet-container">
+                    <article class="meet-info">
+                        <h3>Nossa Sede</h3>
+                        <p>📍 Via dos Vilarejos, 123 - Florença, Itália</p>
+                        <p>📞 +39 055 123456</p>
+                        <p>✉️ contato@tripme.com</p>
+                    </article>
+                    
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <input type="text" placeholder="Seu Nome" required aria-label="Seu Nome">
+                        <input type="email" placeholder="Seu E-mail" required aria-label="Seu E-mail">
+                        <button type="submit">Enviar Contato</button>
+                    </form>
+                </div>
+                <a href="#top" class="back-to-top">▲ Voltar ao Topo</a>
+            </div>
+        </section>
+
+        <section id="advice" class="content-section">
+            <div class="container">
+                <h2>Conselhos de Viagem</h2>
+                <p class="subtitle">Dicas essenciais para sua próxima aventura remota.</p>
+                
+                <div class="advice-grid">
+                    <aside class="advice-card">
+                        <h4>🧳 Arrume as malas com sabedoria</h4>
+                        <p>Vilarejos costumam ter ruas de paralelepípedo. Opte por mochilas de viagem ou malas com rodinhas resistentes.</p>
+                    </aside>
+                    <aside class="advice-card">
+                        <h4>🗣️ Aprenda o básico do idioma</h4>
+                        <p>Em locais remotos, nem todos falam inglês. Saber dizer "Obrigado" e "Por favor" no idioma local abre portas.</p>
+                    </aside>
+                    <aside class="advice-card">
+                        <h4>💵 Dinheiro em espécie</h4>
+                        <p>Pequenos comércios locais e feiras de rua podem não aceitar cartões internacionais. Sempre leve alguns Euros em espécie.</p>
+                    </aside>
+                </div>
+                <a href="#top" class="back-to-top">▲ Voltar ao Topo</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TripMe. Todos os direitos reservados. Desenvolvido para o desafio de Landing Page.</p>
+    </footer>
+
+</body>
+</html>
